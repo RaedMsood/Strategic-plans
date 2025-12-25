@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561804593748",
+    "project_id": "strategic-plans-6fd49",
+    "storage_bucket": "strategic-plans-6fd49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561804593748:android:a9c6588509b8cb55387bc1",
+        "android_client_info": {
+          "package_name": "com.example.strategic_plans"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByD7rZw3b_91szGz5FHbwXs-p3EQFll_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
